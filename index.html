@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sadia Bibi - Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Sadia<span>.</span></div>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-active">Home</a></li>
+      <li><a href="#about" class="nav-pill">About</a></li>
+      <li><a href="#projects" class="nav-pill">Projects</a></li>
+      <li><a href="#resume" class="nav-pill">Resume</a></li>
+      <li><a href="#contact" class="nav-pill">Contact</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content fade-in">
+      <h1>Hi, I'm <span>Sadia Bibi</span></h1>
+      <h2>Frontend Web Developer</h2>
+      <p>I build clean, responsive, and user-friendly websites.</p>
+      <a href="#contact" class="btn">Get In Touch</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-content fade-in">
+      <p>
+        I'm a Frontend Development intern at CodeAlpha, passionate about building
+        interactive and responsive websites using HTML, CSS, and JavaScript.
+        I love learning new technologies and turning ideas into real, working projects.
+      </p>
+      <div class="skills">
+        <span class="skill-badge">HTML</span>
+        <span class="skill-badge">CSS</span>
+        <span class="skill-badge">JavaScript</span>
+        <span class="skill-badge">Responsive Design</span>
+        <span class="skill-badge">Git & GitHub</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <h2 class="section-title">My Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card fade-in">
+        <h3>Image Gallery</h3>
+        <p>A responsive image gallery with lightbox view, navigation, and category filters.</p>
+        <a href="https://github.com/SadiaPannu745-bit/CodeAlpha_ImageGallery" target="_blank" class="btn small">View Code</a>
+      </div>
+      <div class="project-card fade-in">
+        <h3>Calculator</h3>
+        <p>A fully functional calculator with keyboard support and live result preview.</p>
+        <a href="https://github.com/SadiaPannu745-bit/CodeAlpha_Calculator" target="_blank" class="btn small">View Code</a>
+      </div>
+      <div class="project-card fade-in">
+        <h3>Hotelhub</h3>
+        <p>Full-stack Hotel Management System with React frontend and Node.js/Express + MongoDB backend, featuring authentication, room booking, admin dashboard, and Stripe payment integration.</p>
+        <a href="https://github.com/SadiaPannu745-bit/Hotelhub" target="_blank" class="btn small">View Code</a>
+      </div>
+      <div class="project-card fade-in">
+        <h3>Chess Game</h3>
+        <p>Console-based Chess Game in C++ using OOP and Data Structures (Stack, Queue, BST) — includes castling, pawn promotion, and check/checkmate detection.</p>
+        <a href="https://github.com/SadiaPannu745-bit/Chess-Game" target="_blank" class="btn small">View Code</a>
+      </div>
+      <div class="project-card fade-in">
+        <h3>Grocery Management System</h3>
+        <p>Console-based Grocery Management System in C++ using OOP (inheritance) with category-wise shopping, cart management, budget tracking, and automatic discounts.</p>
+        <a href="https://github.com/SadiaPannu745-bit/Grocery-Management-System.cpp" target="_blank" class="btn small">View Code</a>
+      </div>
+      <div class="project-card fade-in">
+        <h3>Handwritten Notes Converter</h3>
+        <p>AI-powered handwriting & document conversion app with OCR, text-to-handwriting generation, and export features. Built with FastAPI backend and React frontend.</p>
+        <a href="https://github.com/SadiaPannu745-bit/Hand-Written-notes-convert-into-text" target="_blank" class="btn small">View Code</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume Section -->
+  <section id="resume" class="section">
+    <h2 class="section-title">Resume</h2>
+    <div class="resume-content fade-in">
+      <p>Want to know more about my background and experience?</p>
+      <a href="resume.pdf" download class="btn">Download Resume</a>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="contact-content fade-in">
+      <p>Feel free to reach out for collaborations or opportunities!</p>
+      <div class="contact-info">
+        <p>📧 sb8678861@gmail.com</p>
+        <p>📱 +92 3236947229</p>
+        <p>📍 Lucknow, pakistan</p>
+      </div>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/sadia-pannu-890b79420/" target="_blank">LinkedIn</a>
+        <a href="https://github.com/SadiaPannu745-bit" target="_blank">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Sadia Bibi. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
